@@ -169,4 +169,3 @@ f.addEventListener("submit",async e=>{
  finally{sub.disabled=false;sub.textContent="Send Project Inquiry"}
 });
 
-*/
