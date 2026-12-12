@@ -1,23 +1,4 @@
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 // CONFIG: set FORM_ENDPOINT to a form service URL (e.g. Formspree, Web3Forms) to enable submissions.
 const FORM_ENDPOINT = "";
 
